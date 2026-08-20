@@ -1,0 +1,9 @@
+DECISIONS = [
+    "ANSWER",
+    "SEARCH_KNOWLEDGE",
+    "GET_CUSTOMER",
+    "GET_ORDER",
+    "GET_PRODUCT",
+    "CREATE_TICKET",
+    "HUMAN_APPROVAL",
+]
