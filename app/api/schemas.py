@@ -9,3 +9,14 @@ class ChatRequest(BaseModel):
 class ChatResponse(BaseModel):
     answer: str
     ticket_id: int | None = None
+
+
+class SignupRequest(BaseModel):
+    name: str
+    email: str
+    password: str
+
+
+class LoginRequest(BaseModel):
+    email: str
+    password: str
